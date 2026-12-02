@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8e9ec">
+  <title>Ruchi & Amit | Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="petal-layer" aria-hidden="true"></div>
+
+  <section id="intro" class="intro">
+    <div class="door door-left"></div><div class="door door-right"></div>
+    <div class="intro-ornament">✧ ❀ ✧</div>
+    <button id="open-invite" class="open-button-2">Open Invitation <span>✦</span></button>
+    <div class="intro-bottom">A CELEBRATION OF LOVE</div>
+  </section>
+
+  <audio id="background-audio" loop preload="none" src="audio/background.mp3"></audio>
+  <audio id="event-audio" preload="none"></audio>
+
+  <main id="website" class="hidden">
+    <header class="hero section">
+      <div class="hero-glow"></div>
+      <p class="eyebrow reveal">TOGETHER WITH THEIR FAMILIES</p>
+      <p class="ganesh reveal">ॐ श्री गणेशाय नमः</p>
+      <p class="script-line reveal">Joyfully invite you to celebrate the wedding of</p>
+      <h1 class="couple-name reveal">Ruchi <span>&</span> Amit</h1>
+      <div class="gold-rule reveal"><i>✧</i></div>
+      <p class="date-large reveal">11 DECEMBER 2026</p>
+      <p class="venue-line reveal">Shri Goverdhan Garden · Mathura</p>
+      <a class="scroll-cue" href="#invitation">SCROLL TO EXPLORE <span>↓</span></a>
+    </header>
+
+    <section id="invitation" class="section invitation">
+      <p class="eyebrow">A NOTE FROM THE FAMILY</p>
+      <h2 class="section-title">With Love & Blessings</h2>
+      <div class="ornament">❧</div>
+      <p class="invite-copy">With immense joy, we invite you to be a part of the wedding celebrations of <strong>Ruchi & Amit</strong>.</p>
+      <p class="invite-copy">The wedding festivities will be celebrated with our loved ones from <strong>9 to 11 December 2026</strong>.</p>
+      <p class="invite-copy">Your presence and blessings will make these moments even more special for our families.</p>
+      <p class="signature">With warm regards,<br><strong>Haresh Agarwal</strong></p>
+    </section>
+
+    <section class="section couple-section">
+      <p class="eyebrow">THE BRIDE & THE GROOM</p>
+      <h2 class="section-title">Two Hearts, One Beautiful Journey</h2>
+      <div class="couple-grid">
+        <article class="person-card reveal">
+          <!-- <div class="portrait-frame"> -->
+            <!-- <img src="images/ruchi.JPG" alt="Sample bride portrait – replace with Ruchi's photo"> -->
+            <p class="person-role">THE BRIDE</p><h3>Ruchi Agarwal</h3><p>Daughter of<br>Mrs. Manju Agarwal & Mr. Haresh Agarwal</p>
+          <!-- </div> -->
+        </article>
+        <article class="person-card reveal">
+          <!-- <div class="portrait-frame"> -->
+            <!-- <img src="images/amit.JPG" alt="Sample groom portrait – replace with Amit's photo"> -->
+            <p class="person-role">THE GROOM</p><h3>Amit Goyal</h3><p>Son of<br>Mrs. Sunita Goyal & Mr. Sitaram Goyal</p>
+          <!-- </div> -->
+        </article>
+      </div>
+      <!-- <p class="photo-note">Sample portraits are included for layout preview. Replace them with your own photos in the <code>images</code> folder.</p> -->
+    </section>
+
+    <section class="section events-section">
+      <p class="eyebrow">SAVE THE DATES</p><h2 class="section-title">Wedding Celebrations</h2>
+      <p class="section-subtitle">Tap any celebration to view its details and enjoy its music.</p>
+      <div class="event-grid">
+        <button class="event-card" data-event="shubh-lagan"><span class="event-number">01</span><span class="event-icon">✧</span><h3>Shubh Lagan</h3><p>9 December 2026 · 10:00 AM</p>
+          <!-- <small>Family Residence, Agra</small> -->
+          <span class="card-link">VIEW DETAILS ↗</span></button>
+        <button class="event-card" data-event="sangeet"><span class="event-number">02</span><span class="event-icon">♫</span><h3>Sangeet &amp; Dinner</h3><p>9 December 2026 · 6:00 PM</p>
+          <!-- <small>Family Residence, Agra</small> -->
+          <span class="card-link">VIEW DETAILS ↗</span></button>
+        <button class="event-card" data-event="haldi"><span class="event-number">03</span><span class="event-icon">❀</span><h3>Haldi Ceremony</h3><p>11 December 2026 · 1:00 PM</p>
+          <!-- <small>Shri Goverdhan Garden, Mathura</small> -->
+          <span class="card-link">VIEW DETAILS ↗</span></button>
+        <button class="event-card" data-event="baraat"><span class="event-number">04</span><span class="event-icon">♕</span><h3>Baraat Reception</h3><p>11 December 2026 · 8:00 PM</p>
+          <!-- <small>Shri Goverdhan Garden, Mathura</small> -->
+          <span class="card-link">VIEW DETAILS ↗</span></button>
+        <button class="event-card" data-event="pheras"><span class="event-number">05</span><span class="event-icon">ॐ</span><h3>Wedding Pheras</h3><p>12 December 2026 · 4:00 AM</p>
+          <!-- <small>Shri Goverdhan Garden, Mathura</small> -->
+          <span class="card-link">VIEW DETAILS ↗</span></button>
+        <button class="event-card" data-event="vidaai"><span class="event-number">06</span><span class="event-icon">♡</span><h3>Vidaai</h3><p>12 December 2026 · Early Morning</p>
+          <!-- <small>Shri Goverdhan Garden, Mathura</small> -->
+          <span class="card-link">VIEW DETAILS ↗</span></button>
+      </div>
+    </section>
+
+    <!-- <section class="section gallery-section">
+      <p class="eyebrow">A FEW BEAUTIFUL MOMENTS</p><h2 class="section-title">Our Gallery</h2>
+      <p class="section-subtitle">A little preview until we add our favourite memories.</p>
+      <div class="gallery-grid">
+        <img src="images/1.JPG" alt="Sample wedding decor">
+        <img src="images/2.JPG" alt="Sample wedding celebration">
+        <img src="images/3.JPG" alt="Sample wedding couple">
+      </div>
+      <p class="photo-note">Replace these sample images with your own in <code>index.html</code>.</p>
+    </section> -->
+
+    <!-- <section class="section family-section">
+      <p class="eyebrow">TWO FAMILIES, ONE CELEBRATION</p><h2 class="section-title">The Families</h2>
+      <div class="family-grid">
+        <div><h3>Ruchi's Family</h3><p>Mrs. Manju Agarwal<br>Mr. Haresh Agarwal</p></div>
+        <div><h3>Amit's Family</h3><p>Mrs. Sunita Goyal<br>Mr. Sitaram Goyal</p></div>
+      </div>
+    </section> -->
+
+    <section class="section venue-section">
+      <p class="eyebrow">JOIN US FOR THE CELEBRATIONS</p><h2 class="section-title">Find Your Way</h2>
+      <div class="map-links">
+        <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Shri+Goverdhan+Garden+near+Goverdhan+Palace+Chandrapuri+Colony+Mathura+Uttar+Pradesh+India">Wedding Venue – Mathura <span>↗</span></a>
+        <a target="_blank" rel="noopener" href="https://maps.app.goo.gl/ZBKCZpX4ePNE9whH6">Family Residence – Agra <span>↗</span></a>
+      </div>
+      <!-- <p class="map-note">The Agra residence link is a placeholder. Replace it with the exact Google Maps link whenever ready.</p> -->
+      <p class="venue-address">Shri Goverdhan Garden, near Goverdhan Palace,<br>Chandrapuri Colony, Mathura, Uttar Pradesh, India.</p>
+    </section>
+
+    <section class="section blessings">
+      <div class="ornament">✧ ❀ ✧</div><h2 class="section-title">Your Presence Is Our Blessing</h2>
+      <p>We look forward to celebrating these unforgettable moments with you.</p>
+      <p class="script-line">With love, Ruchi & Amit</p>
+      <button id="share-button" class="share-button">Share Invitation ↗</button>
+    </section>
+    <footer>MADE WITH LOVE · RUCHI & AMIT · 2026</footer>
+  </main>
+
+  <div id="event-modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel">
+      <button class="modal-close" aria-label="Close details">×</button>
+      <p class="eyebrow">A WEDDING CELEBRATION</p><div class="modal-flower">❀</div>
+      <h2 id="modal-title"></h2><p id="modal-date" class="modal-date"></p>
+      <p id="modal-venue" class="modal-venue"></p>
+      <div class="gold-rule"><i>✧</i></div>
+      <p class="modal-message">We would be delighted to have you celebrate this special occasion with us.</p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
